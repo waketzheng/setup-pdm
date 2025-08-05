@@ -58,7 +58,7 @@ This action also exposes the following outputs:
 This action has a built-in cache support. You can use it like this:
 
 ```yaml
-- uses: pdm-project/setup-pdm@v3
+- uses: pdm-project/setup-pdm@v4
   with:
     python-version: 3.9
     cache: true
@@ -69,7 +69,7 @@ The default path to calculate the cache key is `./pdm.lock`, you can change it b
 **Using a list of file paths to cache dependencies**
 
 ```yaml
-- uses: pdm-project/setup-pdm@v3
+- uses: pdm-project/setup-pdm@v4
   with:
     python-version: 3.9
     cache: true
@@ -81,7 +81,7 @@ The default path to calculate the cache key is `./pdm.lock`, you can change it b
 **Using a glob pattern to cache dependencies**
 
 ```yaml
-- uses: pdm-project/setup-pdm@v3
+- uses: pdm-project/setup-pdm@v4
   with:
     python-version: 3.9
     cache: true
